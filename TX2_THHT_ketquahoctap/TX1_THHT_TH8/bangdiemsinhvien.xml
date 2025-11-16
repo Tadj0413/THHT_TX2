@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<bangdiem>
+  <sinhvien masv="1111" monhoc="Lập trình Windows">
+    <diemlan1>3</diemlan1>
+    <diemlan2>1</diemlan2>
+  </sinhvien>
+  <sinhvien masv="11111" monhoc="Lập trình Python">
+    <diemlan1>8</diemlan1>
+    <diemlan2>15</diemlan2>
+  </sinhvien>
+</bangdiem>

@@ -1,0 +1,11 @@
+E:\TX2_THHT\TX2_THHT\bin\Debug\TX2_THHT.exe.config
+E:\TX2_THHT\TX2_THHT\bin\Debug\TX2_THHT.exe
+E:\TX2_THHT\TX2_THHT\bin\Debug\TX2_THHT.pdb
+E:\TX2_THHT\TX2_THHT\obj\Debug\TX2_THHT.csproj.AssemblyReference.cache
+E:\TX2_THHT\TX2_THHT\obj\Debug\TX2_THHT.Form1.resources
+E:\TX2_THHT\TX2_THHT\obj\Debug\TX2_THHT.Properties.Resources.resources
+E:\TX2_THHT\TX2_THHT\obj\Debug\TX2_THHT.csproj.GenerateResource.cache
+E:\TX2_THHT\TX2_THHT\obj\Debug\TX2_THHT.csproj.CoreCompileInputs.cache
+E:\TX2_THHT\TX2_THHT\obj\Debug\TX2_THHT.exe
+E:\TX2_THHT\TX2_THHT\obj\Debug\TX2_THHT.pdb
+E:\TX2_THHT\TX2_THHT\obj\Debug\TX2_THHT.exe.config

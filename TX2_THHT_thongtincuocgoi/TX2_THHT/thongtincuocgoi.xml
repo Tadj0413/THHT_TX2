@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<thongtincuocgoi>
+  <cuocgoi chinhanh="Hoàng Mai" sodien="111111">
+    <sogoiden>4444</sogoiden>
+    <ngaygoi>2001-07-05</ngaygoi>
+    <sophut>15</sophut>
+  </cuocgoi>
+  <cuocgoi chinhanh="Hoàn Kiếm" sodien="123244">
+    <sogoiden>5555</sogoiden>
+    <ngaygoi>2024-04-09</ngaygoi>
+    <sophut>10</sophut>
+  </cuocgoi>
+</thongtincuocgoi>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<congty>
+  <nhanvien manv="NV01">
+    <hoten>Mai Lan</hoten>
+    <noisinh>Hà Nội</noisinh>
+    <tuoi>20</tuoi>
+    <ngoaingu>Anh</ngoaingu>
+  </nhanvien>
+  <nhanvien manv="NV554">
+    <hoten>DWDWD </hoten>
+    <noisinh>mkifermigfk</noisinh>
+    <tuoi>054</tuoi>
+    <ngoaingu>fmfkeo</ngoaingu>
+  </nhanvien>
+</congty>

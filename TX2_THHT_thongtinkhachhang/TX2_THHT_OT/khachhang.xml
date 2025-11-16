@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<danhsachkhachhang>
+  <khachhang makh="111111" chinhanh="Hà Nội">
+    <hoten>Nguyễn Mạnh Đạt</hoten>
+    <diachi>Phú Thọ</diachi>
+    <sodt>01234567</sodt>
+  </khachhang>
+  <khachhang makh="sss" chinhanh="Hải Dương">
+    <hoten>dđ</hoten>
+    <diachi>dđ</diachi>
+    <sodt>dđ</sodt>
+  </khachhang>
+  <khachhang makh="đwd" chinhanh="Bắc Ninh">
+    <hoten>đwddư</hoten>
+    <diachi>ww</diachi>
+    <sodt>aaa</sodt>
+  </khachhang>
+  <khachhang makh="cvevce" chinhanh="Hà Nội">
+    <hoten>eveve</hoten>
+    <diachi>veve</diachi>
+    <sodt>vevev</sodt>
+  </khachhang>
+</danhsachkhachhang>

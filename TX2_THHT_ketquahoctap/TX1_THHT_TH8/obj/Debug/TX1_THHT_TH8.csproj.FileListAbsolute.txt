@@ -1,0 +1,11 @@
+E:\TX1_THHT_TH8\TX1_THHT_TH8\bin\Debug\TX1_THHT_TH8.exe.config
+E:\TX1_THHT_TH8\TX1_THHT_TH8\bin\Debug\TX1_THHT_TH8.exe
+E:\TX1_THHT_TH8\TX1_THHT_TH8\bin\Debug\TX1_THHT_TH8.pdb
+E:\TX1_THHT_TH8\TX1_THHT_TH8\obj\Debug\TX1_THHT_TH8.csproj.AssemblyReference.cache
+E:\TX1_THHT_TH8\TX1_THHT_TH8\obj\Debug\TX1_THHT_TH8.Form1.resources
+E:\TX1_THHT_TH8\TX1_THHT_TH8\obj\Debug\TX1_THHT_TH8.Properties.Resources.resources
+E:\TX1_THHT_TH8\TX1_THHT_TH8\obj\Debug\TX1_THHT_TH8.csproj.GenerateResource.cache
+E:\TX1_THHT_TH8\TX1_THHT_TH8\obj\Debug\TX1_THHT_TH8.csproj.CoreCompileInputs.cache
+E:\TX1_THHT_TH8\TX1_THHT_TH8\obj\Debug\TX1_THHT_TH8.exe
+E:\TX1_THHT_TH8\TX1_THHT_TH8\obj\Debug\TX1_THHT_TH8.pdb
+E:\TX1_THHT_TH8\TX1_THHT_TH8\obj\Debug\TX1_THHT_TH8.exe.config
